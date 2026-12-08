@@ -6,6 +6,20 @@ A local deployment that wraps [ComfyUI](https://github.com/comfyanonymous/ComfyU
 
 Open it from your phone on the same Wi-Fi. Every hint, button, and slider label matches what the backend actually executes — the UI never silently changes parameters.
 
+![EasyAI Studio: engine picker, prompt panel and live render preview](docs/images/studio.png)
+
+<p align="center"><sub>Screenshot from a real session: MOSS-Image engine, a Chinese prompt, and a generated "SECTOR 7" signage image in the preview.</sub></p>
+
+## Gallery — real outputs
+
+All of the images below were produced by this tool (they are the concept-art posters and seamless textures used by the author's [Ember Protocol](https://github.com/wuuwuu26/ember-protocol) game). Nothing here is stock art:
+
+![Gallery of generated posters and textures](docs/images/gallery.jpg)
+
+The full workspace, including the recent-outputs gallery at the bottom:
+
+![Full page with the recent-outputs gallery](docs/images/studio-gallery.png)
+
 ## Features
 
 - **Three generation engines**, switchable in one click:

@@ -6,6 +6,20 @@
 
 手机连同一 Wi-Fi 即可访问；所有引导文字、按钮、滑杆刻度都与后端实际执行的参数一致——界面怎么写，后端就怎么跑，不偷改参数。
 
+![EasyAI Studio：引擎选择、提示词面板与实时渲染预览](docs/images/studio.png)
+
+<p align="center"><sub>真实会话截图：MOSS-Image 引擎、中文提示词，预览区是生成的「SECTOR 7」警示牌。</sub></p>
+
+## 作品示例 —— 真实输出
+
+下面的图片全部由本工具生成（即作者 [Ember Protocol](https://github.com/wuuwuu26/ember-protocol) 所用的概念海报与无缝贴图），没有任何素材图：
+
+![生成的海报与贴图画廊](docs/images/gallery.jpg)
+
+完整工作台，底部就是「最近生成」画廊：
+
+![完整页面与最近生成画廊](docs/images/studio-gallery.png)
+
 ## 功能
 
 - **三个生图引擎**，界面上一键切换：
